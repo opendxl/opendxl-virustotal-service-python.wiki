@@ -16,16 +16,18 @@
 
 **Service Methods**
 
-  * File
-    * [Report](Service-Methods#file-report)
-    * [Rescan](Service-Methods#file-rescan)
-  * URL
-    * [Report](Service-Methods#url-report)
-    * [Scan](Service-Methods#url-scan)
-  * IP Address
-    * [Report](Service-Methods#ip-address-report)
-  * Domain
-    * [Report](Service-Methods#domain-report)
+  * [Overview](Service-Methods)
+
+    * File
+      * [Report](Service-Methods#file-report)
+      * [Rescan](Service-Methods#file-rescan)
+    * URL
+      * [Report](Service-Methods#url-report)
+      * [Scan](Service-Methods#url-scan)
+    * IP Address
+      * [Report](Service-Methods#ip-address-report)
+    * Domain
+      * [Report](Service-Methods#domain-report)
 
 **Examples**
 
